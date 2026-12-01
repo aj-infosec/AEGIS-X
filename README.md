@@ -1,4 +1,4 @@
-﻿@'
+
 # AEGIS X
 ### Unified Cyber Defense and Security Monitoring Platform
 
