@@ -35,26 +35,30 @@ AEGIS X is a cybersecurity monitoring platform built to manage assets, monitor t
 ## Project Structure
 
 ```text
+@'
+## Project Structure
+
+```text
 AEGIS-X/
-â”œâ”€â”€ app/
-â”‚   â”œâ”€â”€ main.py
-â”‚   â”œâ”€â”€ models.py
-â”‚   â”œâ”€â”€ database.py
-â”‚   â”œâ”€â”€ security.py
-â”‚   â”œâ”€â”€ monitoring.py
-â”‚   â”œâ”€â”€ auth_routes.py
-â”‚   â”œâ”€â”€ asset_routes.py
-â”‚   â”œâ”€â”€ alert_routes.py
-â”‚   â”œâ”€â”€ incident_routes.py
-â”‚   â”œâ”€â”€ init_db.py
-â”‚   â””â”€â”€ create_admin.py
-â”œâ”€â”€ frontend/
-â”‚   â”œâ”€â”€ public/
-â”‚   â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ package.json
-â”‚   â””â”€â”€ package-lock.json
-â”œâ”€â”€ docker-compose.yml
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ .gitignore
-â””â”€â”€ Start-AEGIS-X-Local-Proxy.ps1
+├── app/
+│   ├── main.py
+│   ├── models.py
+│   ├── database.py
+│   ├── security.py
+│   ├── monitoring.py
+│   ├── auth_routes.py
+│   ├── asset_routes.py
+│   ├── alert_routes.py
+│   ├── incident_routes.py
+│   ├── init_db.py
+│   └── create_admin.py
+├── frontend/
+│   ├── public/
+│   ├── scripts/
+│   ├── src/
+│   ├── package.json
+│   └── package-lock.json
+├── docker-compose.yml
+├── requirements.txt
+├── .gitignore
+└── Start-AEGIS-X-Local-Proxy.ps1
