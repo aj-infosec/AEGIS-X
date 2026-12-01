@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const DEFAULT_API_URL = "https://api.aegisx.test";
+const DEFAULT_API_URL = window.location.hostname === "aegisx.test" ? "https://api.aegisx.test" : "http://127.0.0.1:8001";
 const API_STORAGE_KEY = "aegis_api_endpoint";
 
 export const getApiBaseUrl = (): string => {
