@@ -34,7 +34,7 @@ AEGIS X is a cybersecurity monitoring platform built to manage assets, monitor t
 
 ## Project Structure
 
-
+```text
 AEGIS-X/
 ├── app/
 │   ├── main.py
